@@ -1,2 +1,4 @@
-[build]
-target = "x86_64-unknown-linux-gnu"
+# 默认使用本机宿主目标；如需交叉编译 Linux 产物（如 ebpf_monitor），请显式传入：
+# cargo build --target x86_64-unknown-linux-gnu --bin ebpf_monitor
+# [build]
+# target = "x86_64-unknown-linux-gnu"

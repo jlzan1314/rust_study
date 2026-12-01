@@ -24,4 +24,5 @@ fn main() {
     println!("JSON 处理：    cargo run --bin json_demo");
     println!("类型推断：     cargo run --bin type_inference");
     println!("Tokio 异步：   cargo run --bin tokio_demo");
+    println!("内存映射 mmap：cargo run --bin mmap_demo");
 }
