@@ -25,3 +25,4 @@
 | [eBPF 命令监控](ebpf_monitor.md) | Aya 原生实现，按 UID、命令名统计执行次数、开始时间与耗时 |
 | [Axum 路由测试](../tests/axum_examples.rs) | oneshot 请求、JSON 响应断言、404 和 405；运行 `cargo test --test axum_examples` |
 | [mmap 内存映射示例](../src/bin/mmap_demo.rs) | 只读映射、可写原地修改刷盘、偏移局部映射与匿名映射 |
+| [io_uring 异步 I/O 示例](../src/bin/io_uring_demo.rs) | 仅 Linux 5.6+：NOP 探测、异步读写、单次批量提交与 TCP 回显 |
