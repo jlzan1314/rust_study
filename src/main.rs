@@ -25,4 +25,5 @@ fn main() {
     println!("类型推断：     cargo run --bin type_inference");
     println!("Tokio 异步：   cargo run --bin tokio_demo");
     println!("内存映射 mmap：cargo run --bin mmap_demo");
+    println!("Linux io_uring：cargo run --bin io_uring_demo");
 }
